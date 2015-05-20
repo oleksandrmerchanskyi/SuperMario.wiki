@@ -1,1 +1,1 @@
-![](https://github.com/MerchanskyAlexandr/SuperMario/blob/master/SuperMario.GameEngine.UmlClassDiagram.png)
+![](https://github.com/MerchanskyAlexandr/SuperMario/blob/master/Super-Mario-Uml-Class-Diagram.png)
