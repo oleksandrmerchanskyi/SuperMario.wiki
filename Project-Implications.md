@@ -1,0 +1,1 @@
+[Project Implications](https://docs.google.com/document/d/1rGn6w5mzH1aBo1ivv3i2i_-k2NwnOW9WHvb2ypRc8j8/edit?usp=sharing)
